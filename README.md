@@ -1,1 +1,3 @@
-# dev-diary
+## My dev diary
+
+I am a **Software Engineer** with a solid foundation in algorithms, data structures, and full-stack web development. I specialize in building scalable and user-friendly applications using technologies such as ASP.NET, Node.js, React.js, SQL, JavaScript, HTML, CSS, and RESTful APIs. My experience in hackathons, competitions, and training programs has strengthened my problem-solving skills, teamwork, and adaptability. With a background in Pharmacy, I bring analytical thinking and attention to detail into my engineering work. I am eager to contribute to innovative projects and continue expanding my expertise in modern web technologies.
